@@ -1,0 +1,469 @@
+
+/* GENERAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+:root {
+    --background: #080d18;
+    --card: #111b2e;
+    --blue: #2585ff;
+    --light-blue: #64b5ff;
+    --white: #ffffff;
+    --gray: #aab5c7;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: var(--background);
+    color: var(--white);
+    line-height: 1.7;
+}
+
+/* NAVIGATION */
+
+header {
+    background: rgba(8, 13, 24, 0.96);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 1px solid #1d2c44;
+}
+
+.navbar {
+    max-width: 1150px;
+    margin: auto;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: 800;
+}
+
+.logo span {
+    color: var(--blue);
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: var(--gray);
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--blue);
+}
+
+.menu-btn {
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+/* HERO */
+
+.hero {
+    max-width: 1150px;
+    margin: auto;
+    min-height: 600px;
+    padding: 100px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+}
+
+.intro {
+    color: var(--light-blue);
+    letter-spacing: 4px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.hero h1 {
+    font-size: clamp(48px, 7vw, 75px);
+    margin: 10px 0;
+    line-height: 1.2;
+}
+
+.hero h1 span,
+.section-heading h2 span,
+.goal-card h2 span {
+    color: var(--blue);
+}
+
+.hero h2 {
+    color: var(--light-blue);
+    font-size: 23px;
+    margin-bottom: 20px;
+}
+
+.hero-description {
+    max-width: 550px;
+    color: var(--gray);
+    margin-bottom: 30px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    padding: 13px 22px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.primary-btn {
+    background: var(--blue);
+    color: white;
+    border: 1px solid var(--blue);
+}
+
+.outline-btn {
+    background: transparent;
+    color: white;
+    border: 1px solid var(--blue);
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    opacity: 0.85;
+}
+
+/* PROFILE CARD */
+
+.hero-card {
+    background: var(--card);
+    border: 1px solid #263a59;
+    border-radius: 15px;
+    padding: 40px;
+    min-width: 260px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.hero-card:hover {
+    border-color: var(--blue);
+    transform: translateY(-5px);
+}
+
+.profile-circle {
+    width: 120px;
+    height: 120px;
+    margin: 0 auto 20px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #1266d5, #64b5ff);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 40px;
+    font-weight: 800;
+}
+
+.hero-card h3 {
+    font-size: 23px;
+}
+
+.hero-card p {
+    color: var(--gray);
+}
+
+.status {
+    color: var(--light-blue);
+    font-size: 12px;
+}
+
+/* GENERAL SECTIONS */
+
+.section {
+    max-width: 1100px;
+    margin: auto;
+    padding: 80px 20px;
+}
+
+.section-heading {
+    margin-bottom: 35px;
+}
+
+.section-heading p,
+.goal-card > p:first-child {
+    color: var(--light-blue);
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: 700;
+}
+
+.section-heading h2 {
+    font-size: 38px;
+    margin-top: 5px;
+}
+
+/* ABOUT */
+
+.about-card,
+.education-card,
+.contact-card {
+    background: var(--card);
+    padding: 35px;
+    border: 1px solid #263a59;
+    border-radius: 10px;
+    color: var(--gray);
+}
+
+/* EDUCATION */
+
+.education-card {
+    border-left: 4px solid var(--blue);
+    position: relative;
+}
+
+.year {
+    color: var(--light-blue);
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.education-card h3 {
+    color: white;
+    font-size: 23px;
+}
+
+.education-card h4 {
+    color: var(--blue);
+    margin-bottom: 10px;
+}
+
+.education-status {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 6px 12px;
+    background: #18345a;
+    color: var(--light-blue);
+    border-radius: 4px;
+    font-size: 12px;
+}
+
+/* SKILLS */
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    gap: 20px;
+}
+
+.skill-card {
+    background: var(--card);
+    border: 1px solid #263a59;
+    border-radius: 10px;
+    padding: 30px 20px;
+    transition: 0.3s;
+}
+
+.skill-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--blue);
+}
+
+.skill-icon {
+    color: var(--light-blue);
+    font-size: 24px;
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+.skill-card h3 {
+    font-size: 17px;
+    margin-bottom: 5px;
+}
+
+.skill-card p {
+    color: var(--gray);
+    font-size: 13px;
+}
+
+/* CAREER GOAL */
+
+.goal-card {
+    text-align: center;
+    padding: 60px 30px;
+    background: linear-gradient(135deg, #101e35, #0c1525);
+    border: 1px solid #263a59;
+    border-radius: 12px;
+}
+
+.goal-card h2 {
+    font-size: 35px;
+    margin: 15px 0;
+}
+
+.goal-card > p:last-child {
+    color: var(--gray);
+    max-width: 650px;
+    margin: auto;
+}
+
+/* CONTACT */
+
+.contact-card p {
+    padding: 10px 0;
+    border-bottom: 1px solid #263a59;
+}
+
+.contact-card p:last-child {
+    border-bottom: none;
+}
+
+.contact-card strong {
+    color: var(--light-blue);
+}
+
+.contact-card span {
+    color: var(--gray);
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 30px 20px;
+    border-top: 1px solid #263a59;
+    color: var(--gray);
+    font-size: 13px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    .menu-btn {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        background: #101b2d;
+        flex-direction: column;
+        text-align: center;
+        padding: 25px;
+        gap: 20px;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 70px 20px;
+    }
+
+    .hero-description {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero-card {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    .section {
+        padding: 60px 20px;
+    }
+
+    .section-heading h2 {
+        font-size: 30px;
+    }
+
+    .goal-card h2 {
+        font-size: 27px;
+    }
+}
+
+/* PRINT / PDF */
+
+@media print {
+
+    body {
+        background: white;
+        color: #111;
+    }
+
+    header,
+    .hero-buttons,
+    footer {
+        display: none !important;
+    }
+
+    .hero,
+    .section {
+        min-height: auto;
+        padding: 20px;
+    }
+
+    .hero-card,
+    .about-card,
+    .education-card,
+    .skill-card,
+    .contact-card,
+    .goal-card {
+        background: white;
+        color: #111;
+        border: 1px solid #ccc;
+        break-inside: avoid;
+    }
+
+    .hero-description,
+    .about-card,
+    .education-card,
+    .skill-card p,
+    .goal-card > p:last-child,
+    .contact-card p {
+        color: #333;
+    }
+
+    .hero h1,
+    .hero-card h3,
+    .skill-card h3,
+    .education-card h3 {
+        color: #111;
+    }
+
+    .section-heading h2 {
+        color: #111;
+    }
+}
